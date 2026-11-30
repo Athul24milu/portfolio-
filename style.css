@@ -904,8 +904,8 @@ h1, h2, h3, .brand-name { font-family: 'Space Grotesk', sans-serif; }
 
 .proj-thumb { position: relative; height: 210px; background: #050506; border-bottom: 1px solid var(--border); overflow: hidden; }
 .proj-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.55s ease; }
-.proj-thumb.pcb-thumb-wrap { background: radial-gradient(circle at 50% 50%, rgba(225, 29, 36, 0.14), #050506 72%); padding: 14px; }
-.proj-thumb img.pcb-thumb { object-fit: contain; filter: drop-shadow(0 10px 22px rgba(225, 29, 36, 0.22)); }
+.proj-thumb.pcb-thumb-wrap { background: #f4f4f2; padding: 10px; }
+.proj-thumb img.pcb-thumb { object-fit: contain; }
 .proj-card:hover .proj-thumb img { transform: scale(1.06); }
 
 .proj-cat {
