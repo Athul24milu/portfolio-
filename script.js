@@ -392,8 +392,12 @@ function initTedyProjectsScroll() {
     return words.slice(0, 2).join(' ');
   }
 
+  function isStaticDeckMode() {
+    return prefersReduced || window.innerWidth <= 760;
+  }
+
   function updateStageHeight() {
-    if (prefersReduced) {
+    if (isStaticDeckMode()) {
       stage.style.height = 'auto';
       return;
     }
@@ -401,7 +405,7 @@ function initTedyProjectsScroll() {
     if (count <= 1) {
       stage.style.height = 'auto';
     } else {
-      const stepPx = window.innerWidth <= 760 ? 320 : 420;
+      const stepPx = 420;
       const vpH = viewport.offsetHeight || Math.round(window.innerHeight * 0.85);
       stage.style.height = `${vpH + (count - 1) * stepPx}px`;
     }
@@ -506,11 +510,19 @@ function initTedyProjectsScroll() {
   }
 
   function renderDeck(progress) {
-    if (prefersReduced) return;
+    if (isStaticDeckMode()) {
+      visibleCards.forEach((card) => {
+        card.classList.remove('is-active');
+        card.style.transform = '';
+        card.style.opacity = '';
+        card.style.zIndex = '';
+        card.style.pointerEvents = '';
+      });
+      return;
+    }
     const count = visibleCards.length;
     const floatIdx = count <= 1 ? 0 : progress * (count - 1);
     const activeIdx = Math.max(0, Math.min(count - 1, Math.round(floatIdx)));
-    const isMobile = window.innerWidth <= 760;
 
     if (progressFill) {
       const pct = count <= 1 ? 100 : progress * 100;
@@ -543,21 +555,21 @@ function initTedyProjectsScroll() {
 
       if (offset >= 0) {
         const d = Math.min(offset, 4);
-        tx = d * (isMobile ? 10 : 24);
-        ty = d * (isMobile ? 12 : 22);
+        tx = d * 24;
+        ty = d * 22;
         tz = -d * 56;
-        rz = d * (isMobile ? 2.2 : 4.1);
-        ry = -d * (isMobile ? 1.8 : 4.8);
+        rz = d * 4.1;
+        ry = -d * 4.8;
         rx = d * 1.6;
         scale = Math.max(0.74, 1 - d * 0.065);
         opacity = offset > 3.1 ? Math.max(0, 1 - (offset - 3.1) * 1.4) : Math.max(0.32, 1 - d * 0.16);
         zIndex = 40 - Math.round(d * 6);
       } else {
         const p = Math.min(-offset, 1.6);
-        tx = -p * (isMobile ? 26 : 52);
-        ty = -p * (isMobile ? 64 : 112);
+        tx = -p * 52;
+        ty = -p * 112;
         tz = -p * 72;
-        rz = -p * (isMobile ? 4.2 : 7.8);
+        rz = -p * 7.8;
         rx = p * 8.5;
         scale = Math.max(0.76, 1 - p * 0.12);
         opacity = Math.max(0, 1 - p * 0.96);
@@ -586,10 +598,14 @@ function initTedyProjectsScroll() {
     requestAnimationFrame(tick);
   }
 
-  // Click stacked background card to bring it smoothly into focus
+  // Click stacked background card to bring it smoothly into focus (or open modal on mobile)
   allCards.forEach((card) => {
     card.addEventListener('click', (e) => {
       if (e.target.closest('.details-btn, a')) return;
+      if (isStaticDeckMode()) {
+        card.querySelector('.details-btn')?.click();
+        return;
+      }
       const idx = visibleCards.indexOf(card);
       if (idx !== -1 && idx !== lastActiveIdx) {
         scrollToIndex(idx);
