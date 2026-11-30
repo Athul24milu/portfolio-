@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="100%" stop-color="#11263c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)"/>
+  <circle cx="240" cy="295" r="65" fill="none" stroke="#00e5ff" stroke-width="6"/>
+  <circle cx="560" cy="295" r="65" fill="none" stroke="#00e5ff" stroke-width="6"/>
+  <path d="M240 295 L350 185 L485 185 L560 295 M350 185 L325 140 L290 140 M485 185 L525 150" fill="none" stroke="#ffb300" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="355" y="210" width="95" height="58" rx="8" fill="#00e5ff" fill-opacity="0.2" stroke="#00e5ff" stroke-width="3"/>
+  <text x="400" y="75" text-anchor="middle" fill="#edf2f7" font-family="Arial, sans-serif" font-size="28" font-weight="bold">VELKYN — Custom Electric Motorcycle</text>
+  <text x="400" y="410" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="16">Replace assets/velkyn-bike.svg with your real bike photo</text>
+</svg>

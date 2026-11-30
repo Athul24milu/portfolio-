@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Athul Vinod | Robotics R&amp;D Engineer</title>
+  <meta name="description" content="Personal portfolio of Athul Vinod — Robotics R&amp;D Engineer specializing in UAV systems, EV hardware, CAD, and physical prototyping." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600;1,700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Interactive Cursor Spotlight & Subtle Ambient Dust Canvas -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal Transparent Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-badge">AV</span>
+        <span class="brand-name">Athul Vinod</span>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">ROBOTICS R&amp;D<br />HARDWARE ENGINEER</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Expertise</a>
+        <a href="#qualifications">Journey</a>
+        <a href="#certificates">Press &amp; Certs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="assets/Athul-Vinod-Resume.pdf" target="_blank" rel="noopener" class="nav-resume">Resume &#8595;</a>
+        <a href="#contact" class="omni-pill">
+          <span>Contact Me</span>
+          <span class="pill-arrow">&#8599;</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- BAND 1: Full-Bleed VELKYN Background Hero -->
+  <section class="hero" id="home">
+    <!-- Full-Bleed VELKYN Background Photo + Dark Scrim -->
+    <div class="hero-bg-photo" aria-hidden="true">
+      <img src="assets/velkyn-side-hd.png" alt="VELKYN Electric Motorcycle" class="hero-bg-img" />
+    </div>
+
+    <!-- Calm Home-Screen BetaFPV Air65 Accent -->
+    <div class="whoop-flyer" id="whoopFlyer" aria-hidden="true">
+      <img src="assets/air65-real.png" alt="BetaFPV Air65 Whoop" class="whoop-img" />
+      <div class="prop-slot p-top"><div class="prop-disc spin-cw"></div></div>
+      <div class="prop-slot p-left"><div class="prop-disc spin-ccw"></div></div>
+      <div class="prop-slot p-right"><div class="prop-disc spin-ccw"></div></div>
+      <div class="prop-slot p-bottom"><div class="prop-disc spin-cw"></div></div>
+    </div>
+
+    <div class="hero-spotlight" aria-hidden="true"></div>
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+
+    <div class="container hero-stage">
+      <!-- Left Editorial Column -->
+      <div class="hero-left">
+        <div class="eyebrow-rule">
+          <span>ATHUL VINOD &bull; ROBOTICS R&amp;D ENGINEER</span>
+          <i class="rule-line"></i>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-line-mask"><span class="hero-line-inner">Engineering</span></span>
+          <span class="hero-line-mask"><span class="hero-line-inner">Intelligence.</span></span>
+          <span class="hero-line-mask"><span class="hero-line-inner muted-heading hero-shimmer-line">Building the Future.</span></span>
+        </h1>
+
+        <div class="hero-typing-line">
+          <span class="mono-gt">&gt;_</span>
+          <span id="heroTyping">Robotics R&amp;D Engineer</span><span class="type-cursor">|</span>
+        </div>
+
+        <p class="hero-desc">
+          Hands-on <strong>Robotics R&amp;D Engineer</strong> from Kochi, Kerala &mdash; building physical electric vehicles,
+          custom <strong>ESP32 flight controllers</strong>, multirotor UAVs, CoreXY 3D printers, and electromechanical prototypes from scratch.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="omni-pill">
+            <span>Explore Projects</span>
+            <span class="pill-arrow">&#8599;</span>
+          </a>
+          <a href="assets/Athul-Vinod-Resume.pdf" target="_blank" rel="noopener" class="btn-outline-pill">
+            <span>Download Resume</span>
+            <span>&#8595;</span>
+          </a>
+        </div>
+
+        <div class="hero-socials hero-socials-left">
+          <a href="https://www.linkedin.com/in/athulvinod-in" target="_blank" rel="noopener" class="social-circle" title="LinkedIn" aria-label="LinkedIn">in</a>
+          <a href="https://youtube.com/@athul_art" target="_blank" rel="noopener" class="social-circle" title="YouTube" aria-label="YouTube">&#9654;</a>
+          <a href="https://instagram.com/techno_craft__" target="_blank" rel="noopener" class="social-circle" title="Instagram" aria-label="Instagram">IG</a>
+          <a href="mailto:vinodathul203@gmail.com" class="social-circle" title="Email" aria-label="Email">&#9993;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Single Refined Infinite Technical Ticker -->
+    <div class="marquee-shell">
+      <div class="marquee-bar">
+        <div class="marquee-track marquee-left">
+          <span>&#9670; VELKYN Electric Motorcycle</span>
+          <span>&#9670; MATRIX40 ESP32-S3 Flight Controller</span>
+          <span>&#9670; Hexacopter &amp; Micro-FPV UAVs</span>
+          <span>&#9670; CoreXY 3D Printer &amp; 2D Plotter</span>
+          <span>&#9670; Fusion 360 CAD &amp; Rapid Prototyping</span>
+          <span>&#9670; EV Powertrain &amp; BMS Diagnostics</span>
+          <span>&#9670; VELKYN Electric Motorcycle</span>
+          <span>&#9670; MATRIX40 ESP32-S3 Flight Controller</span>
+          <span>&#9670; Hexacopter &amp; Micro-FPV UAVs</span>
+          <span>&#9670; CoreXY 3D Printer &amp; 2D Plotter</span>
+          <span>&#9670; Fusion 360 CAD &amp; Rapid Prototyping</span>
+          <span>&#9670; EV Powertrain &amp; BMS Diagnostics</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 2: Editorial Architectural Split (About Me + Precision Detail) -->
+  <section class="split-band" id="about">
+    <div class="split-main">
+      <img src="assets/velkyn-icon-only.png" alt="" aria-hidden="true" class="about-bg-logo" />
+      <div class="split-text">
+        <div class="about-header-row">
+          <div class="photo-frame photo-frame-compact">
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+            <img src="assets/profile.jpg" alt="Athul Vinod" />
+          </div>
+          <div>
+            <span class="section-tag">01 / ABOUT ME</span>
+            <h2 class="section-title">More Than Theory. Real-World Capability.</h2>
+          </div>
+        </div>
+        <p class="about-text">
+          I'm <strong>Athul Vinod</strong>, a hands-on <strong>Robotics R&amp;D Engineer</strong> from Ernakulam / Kochi, Kerala.
+          Holding a <strong>Diploma in Automobile Engineering</strong> (Govt. Polytechnic Kalamassery, April 2025) and an
+          <strong>EV Service &amp; Maintenance Certification</strong> from <strong>IIT Palakkad (IPTIF)</strong> with Devise Electronics &amp; LFEI,
+          I bridge mechanical CAD, electronics integration, and physical troubleshooting.
+        </p>
+        <p class="about-text">
+          With 13 months at <strong>QMark Technolabs</strong> (4m internship + 9m R&amp;D Engineer / Trainer) and work as a
+          <strong>Fusion 360 CAD Trainer &amp; Student Project Mentor</strong> at <strong>Luminar Technolab</strong>, I build reliable hardware prototypes from concept to field validation.
+        </p>
+        <a href="assets/Athul-Vinod-Resume.pdf" target="_blank" rel="noopener" class="inline-arrow-link">
+          Download Full Resume <span>&#8599;</span>
+        </a>
+      </div>
+
+      <div class="split-visual">
+        <div class="leader-callouts">
+          <div class="callout">
+            <span class="c-dot"></span>
+            <div><strong>ROBOTICS &amp; UAV R&amp;D</strong><small>Custom flight controllers &amp; multirotors</small></div>
+          </div>
+          <div class="callout">
+            <span class="c-dot orange"></span>
+            <div><strong>EV &amp; BMS SYSTEMS</strong><small>VELKYN bike &amp; IIT-P certified diagnostics</small></div>
+          </div>
+          <div class="callout">
+            <span class="c-dot"></span>
+            <div><strong>CAD &amp; PROTOTYPING</strong><small>Fusion 360, CoreXY &amp; 3D printing</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split-aside">
+      <img src="assets/velkyn-front.jpg" alt="VELKYN Hardware Precision Detail" class="aside-bg-img" />
+      <div class="aside-overlay">
+        <h3>PRECISION<br />IN EVERY<br />DETAIL.</h3>
+        <a href="#projects" class="circle-arrow-btn" aria-label="View projects">&#8599;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 3: Engineered Projects (Tedy-Style Sticky Scroll Showcase) -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="lineup-header">
+        <div>
+          <span class="section-tag">02 / SELECTED CASE STUDIES</span>
+          <h2 class="section-title">Engineered Projects</h2>
+          <p class="section-sub">Real hardware builds across electric vehicles, UAVs, custom PCBs, 3D printers, and robotics.</p>
+        </div>
+        <div class="filter-bar" id="projectFilters">
+          <button class="filter-btn active" data-filter="all">All (8)</button>
+          <button class="filter-btn" data-filter="ev">EV &amp; VELKYN</button>
+          <button class="filter-btn" data-filter="uav">UAV / Drones</button>
+          <button class="filter-btn" data-filter="robotics">Robotics</button>
+          <button class="filter-btn" data-filter="3dprint">3D Printing</button>
+        </div>
+      </div>
+
+      <div class="tedy-projects-stage" id="tedyProjectsStage">
+        <div class="tedy-sticky-viewport" id="tedyStickyViewport">
+          <div class="tedy-grid">
+            <!-- Left: Scroll-Synced Project Narrative & Step Rail -->
+            <div class="tedy-sidebar">
+              <div class="tedy-hud-top">
+                <span class="tedy-hud-label">SCROLL-SYNCED BUILD LOG</span>
+                <div class="tedy-hud-controls">
+                  <button class="tedy-arrow-btn" id="projPrev" type="button" aria-label="Previous project">&#10094;</button>
+                  <span class="tedy-counter" id="tedyCounter">01 / 08</span>
+                  <button class="tedy-arrow-btn" id="projNext" type="button" aria-label="Next project">&#10095;</button>
+                </div>
+              </div>
+
+              <div class="tedy-progress-track" aria-hidden="true">
+                <div class="tedy-progress-fill" id="tedyProgressFill"></div>
+              </div>
+
+              <div class="tedy-active-meta" id="tedyActiveMeta">
+                <span class="tedy-active-cat" id="tedyActiveCat">FLAGSHIP // EV</span>
+                <h3 class="tedy-active-title" id="tedyActiveTitle">VELKYN &mdash; Custom Electric Motorcycle</h3>
+                <p class="tedy-active-sub" id="tedyActiveSub">GI Trellis Chassis &bull; BLDC Hub &bull; 48V LFP</p>
+                <p class="tedy-active-desc" id="tedyActiveDesc">Built solo over one relentless year from bare GI-pipe tubing and handmade fiberglass molds — cutting, welding, reshaping, and wiring every subsystem by hand until VELKYN hit the road (~100 kg, 50&ndash;70 km range, 3 ride modes, reverse assist, ~3.5 hr charging) and earned features in CarToq, Mathrubhumi, Kerala Kaumudi &amp; Janmabhumi.</p>
+                <div class="tedy-active-actions">
+                  <button class="omni-pill details-btn" id="tedyDetailsBtn" type="button"
+                    data-img="assets/velkyn-side-hd.png"
+                    data-title="VELKYN — Custom Hand-Built Electric Motorcycle"
+                    data-story="Built solo over one relentless year from bare GI-pipe tubing and handmade fiberglass molds — cutting, welding, reshaping, and wiring every subsystem by hand until VELKYN hit the road (~100 kg, 50–70 km range, 3 ride modes, reverse assist, ~3.5 hr charging) and earned features in CarToq, Mathrubhumi, Kerala Kaumudi & Janmabhumi."
+                    data-desc="Spent one full year building VELKYN from the ground up — drafting geometry, cutting and welding a custom GI-pipe trellis chassis, laying fiberglass panels over hand-built molds, and integrating the BLDC hub powertrain with a 48V LFP pack (50–70 km range, ~3.5 hr charging), 3 ride modes, reverse assist, remote start, and anti-theft protection. Through repeated frame revisions, harness reworks, and real-world road tests (~100 kg curb weight), the bike earned coverage across CarToq, Mathrubhumi, Kerala Kaumudi & Janmabhumi."
+                    data-link="https://www.cartoq.com/bike-life/21-year-old-kerala-student-builds-custom-electric-motorcycle/"
+                    data-link-label="Read CarToq Article">
+                    <span>Inspect Build</span>
+                    <span class="pill-arrow">&#8599;</span>
+                  </button>
+                  <a href="#" target="_blank" rel="noopener" class="btn-outline-pill" id="tedyPdfBtn" style="display:none;">
+                    <span>User Manual PDF</span>
+                    <span>&#8599;</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="tedy-step-rail" id="tedyStepRail" aria-label="Project sequence"></div>
+            </div>
+
+            <!-- Right: Tedy-Style 3D Scrubbed Card Deck -->
+            <div class="tedy-deck-wrap">
+              <div class="tedy-deck" id="projTrack">
+            <!-- 1: VELKYN -->
+            <article class="proj-card" data-category="ev">
+          <div class="proj-thumb">
+            <img src="assets/velkyn-side-hd.png" alt="VELKYN Electric Motorcycle" />
+            <span class="proj-cat">FLAGSHIP // EV</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>VELKYN &mdash; Custom Electric Motorcycle</h3>
+              <span class="proj-sub">GI Trellis Chassis &bull; BLDC Hub &bull; 48V LFP</span>
+            </div>
+            <p class="proj-desc">Spent a full year welding a custom GI-pipe trellis frame, molding fiberglass bodywork from scratch, and dialing in a ~100 kg streetfighter through late-night workshop grit.</p>
+            <div class="proj-footer">
+              <span class="tag-pill">EV Powertrain &bull; 4&times; Press</span>
+              <button class="circle-arrow-btn details-btn" data-img="assets/velkyn-side-hd.png" data-title="VELKYN — Custom Hand-Built Electric Motorcycle" data-story="Built solo over one relentless year from bare GI-pipe tubing and handmade fiberglass molds — cutting, welding, reshaping, and wiring every subsystem by hand until VELKYN hit the road (~100 kg, 50–70 km range, 3 ride modes, reverse assist, ~3.5 hr charging) and earned features in CarToq, Mathrubhumi, Kerala Kaumudi & Janmabhumi." data-desc="Spent one full year building VELKYN from the ground up — drafting geometry, cutting and welding a custom GI-pipe trellis chassis, laying fiberglass panels over hand-built molds, and integrating the BLDC hub powertrain with a 48V LFP pack (50–70 km range, ~3.5 hr charging), 3 ride modes, reverse assist, remote start, and anti-theft protection. Through repeated frame revisions, harness reworks, and real-world road tests (~100 kg curb weight), the bike earned coverage across CarToq, Mathrubhumi, Kerala Kaumudi & Janmabhumi." data-link="https://www.cartoq.com/bike-life/21-year-old-kerala-student-builds-custom-electric-motorcycle/" data-link-label="Read CarToq Article" aria-label="View VELKYN details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2: VELKYN Electrical & Thermal Fix -->
+        <article class="proj-card" data-category="ev">
+          <div class="proj-thumb">
+            <img src="assets/velkyn-front.jpg" alt="VELKYN Electrical Integration" />
+            <span class="proj-cat">EV SYSTEMS</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>VELKYN Cockpit &amp; Thermal Upgrade</h3>
+              <span class="proj-sub">Wiring Harness &amp; Powertrain Testing</span>
+            </div>
+            <p class="proj-desc">Routed the entire twin-projector lighting and cluster harness by hand, traced early motor overheating under load, and rebuilt the drive stage with a higher-torque BLDC hub.</p>
+            <div class="proj-footer">
+              <span class="tag-pill">Fault Analysis</span>
+              <button class="circle-arrow-btn details-btn" data-img="assets/velkyn-front.jpg" data-title="VELKYN — Electrical Integration & Testing" data-story="Wired the complete front-to-rear harness — twin-projector lighting, indicators, and digital instrument cluster — before early road runs exposed thermal overheating under load. Diagnosed the bottleneck step by step, upgraded to a higher-torque BLDC hub unit, and validated thermal stability on sustained street tests." data-desc="Designed, crimped, and routed VELKYN's complete electrical harness from scratch, integrating twin-projector headlamps, turn indicators, switch assemblies, and a digital cluster. When initial road trials pushed the first motor into thermal stress under sustained load, I isolated the thermal bottleneck, swapped in a higher-torque BLDC hub motor, reworked phase and power connections, and stress-tested the upgraded drivetrain on repeated street runs." aria-label="View VELKYN cockpit details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3: MATRIX40 FC -->
+        <article class="proj-card" data-category="uav">
+          <div class="proj-thumb pcb-thumb-wrap">
+            <img src="assets/matrix40-3d.png" alt="ESP FPV MATRIX40 1S Flight Controller PCB" class="pcb-thumb" />
+            <span class="proj-cat">CUSTOM PCB // UAV</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>ESP FPV (MATRIX40) Flight Controller</h3>
+              <span class="proj-sub">40&times;40 mm ESP32-S3 PCB &amp; Micro-Whoop</span>
+            </div>
+            <p class="proj-desc">Took a custom 40&times;40 mm 1S flight controller from compact PCB layout to micro-whoop flights, debugging power boost, OSD, and motor FET stages plus authoring a 6-page manual.</p>
+            <div class="proj-footer">
+              <a href="assets/ESP-FPV-MATRIX40-Manual.pdf" target="_blank" rel="noopener" class="tag-pill link-pill">User Manual PDF &#8599;</a>
+              <button class="circle-arrow-btn details-btn" data-img="assets/matrix40-3d.png" data-title="ESP FPV (MATRIX40) — 1S Flight Controller PCB" data-story="Engineered the 40×40 mm MATRIX40 1S flight-controller PCB around XIAO ESP32-S3, MPU-6050 IMU, AT7456E OSD, and a 5V boost stage — iterating trace layout, 4 switched-negative motor outputs, and a custom 3D-printed whoop airframe, then documenting every pin and test procedure in a 6-page hardware manual." data-desc="Took ESP FPV (MATRIX40) from schematic capture and compact 40×40 mm PCB layout to bench bring-up, custom 3D-printed micro-whoop airframe integration, and hover validation. Integrated a XIAO ESP32-S3 MCU, MPU-6050 IMU, AT7456E analog OSD, 5V boost regulator, and 4 switched-negative brushed motor driver outputs, troubleshooting board bring-up on the bench and authoring a complete 6-page hardware user manual." data-pdf="assets/ESP-FPV-MATRIX40-Manual.pdf" aria-label="View MATRIX40 details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4: Hexacopter UAV -->
+        <article class="proj-card" data-category="uav">
+          <div class="proj-thumb">
+            <img src="assets/drone-hexacopter.jpg" alt="Hexacopter UAV Field Test" />
+            <span class="proj-cat">PIXHAWK // UAV</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>Semi-Autonomous Hexacopter UAV</h3>
+              <span class="proj-sub">Pixhawk Flight Controller &bull; Telemetry &amp; GPS</span>
+            </div>
+            <p class="proj-desc">Built and harnessed a 6-rotor Pixhawk platform from bare airframe and PDB wiring up to outdoor hovers, calibrating ESCs, telemetry link, and GPS module in real wind conditions.</p>
+            <div class="proj-footer">
+              <span class="tag-pill">Pixhawk &bull; Field Tested</span>
+              <button class="circle-arrow-btn details-btn" data-img="assets/drone-hexacopter.jpg" data-title="Semi-Autonomous 6-Rotor Hexacopter UAV (Pixhawk)" data-story="Built and debugged a 6-rotor semi-autonomous hexacopter from bare frame up — soldering the high-current power distribution harness, calibrating six BLDC ESCs, isolating vibration around the Pixhawk flight controller, telemetry radio, and GPS module, and proving flight stability outdoors." data-desc="Assembled, wired, and field-tested a semi-autonomous 6-rotor hexacopter built around a Pixhawk flight controller. Executed high-current power distribution soldering, clean ESC and BLDC propulsion harness routing, telemetry module pairing, GPS module integration, compass/IMU calibration, and methodical outdoor hover validation." aria-label="View Hexacopter details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5: CoreXY & Plotter -->
+        <article class="proj-card" data-category="3dprint">
+          <div class="proj-thumb">
+            <img src="assets/corexy-printer.jpg" alt="Custom CoreXY 3D Printer" />
+            <span class="proj-cat">MECHATRONICS</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>CoreXY 3D Printer &amp; 2D Plotter</h3>
+              <span class="proj-sub">2020 Extrusion &amp; Synchronized Step-Dir</span>
+            </div>
+            <p class="proj-desc">Squared a custom 2020-extrusion CoreXY printer from raw parts, tuning dual-Z rods, belt tension, and Bowden flow alongside custom step-direction 2D plotter hardware.</p>
+            <div class="proj-footer">
+              <span class="tag-pill">CoreXY Kinematics</span>
+              <button class="circle-arrow-btn details-btn" data-img="assets/corexy-printer.jpg" data-title="Custom CoreXY 3D Printer & 2D Plotter" data-story="Squared and assembled a custom 2020-extrusion CoreXY 3D printer from bare rails and extrusions — solving belt-path tension balance, dual-Z linear rod alignment, PEI bed tramming, and Bowden tuning — alongside custom step-direction stepper-control hardware for synchronized 2D plotting." data-desc="Built and calibrated a 2020 aluminum-extrusion CoreXY 3D printer from individual mechanical and motion components, resolving gantry squareness, belt-tension symmetry, dual-Z linear rod alignment, PEI build-plate leveling, and Bowden hotend extrusion tuning. Alongside the printer, built step-direction stepper control hardware for synchronized 2D plotting." aria-label="View CoreXY details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6: Bipedal Bot -->
+        <article class="proj-card" data-category="robotics">
+          <div class="proj-thumb">
+            <img src="assets/robot-humanoid.jpg" alt="Bipedal Humanoid Robot" />
+            <span class="proj-cat">CAD &amp; ROBOTICS</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>Bipedal Humanoid Prototype</h3>
+              <span class="proj-sub">Fusion 360 &bull; 3D Print &bull; Multi-DOF Servos</span>
+            </div>
+            <p class="proj-desc">Iterated Fusion 360 links through multiple FDM prints and fit tweaks, assembling high-torque multi-DOF servo chains until coordinated limb motion held under real load.</p>
+            <div class="proj-footer">
+              <span class="tag-pill">Fusion 360</span>
+              <button class="circle-arrow-btn details-btn" data-img="assets/robot-humanoid.jpg" data-title="Bipedal Humanoid Robot — CAD & Servo Assembly" data-story="Modeled structural limbs and brackets in Fusion 360, putting every part through repeated CAD-to-FDM print iterations to dial in joint tolerances, horn clearances, and wiring routes before assembling multi-DOF high-torque servo chains and tuning coordinated bipedal motion under real load." data-desc="End-to-end mechanical prototyping in Fusion 360 and FDM 3D printing: refined bracket stiffness, fastener clearances, and internal cable channels across multiple test prints, then assembled multi-DOF high-torque servo joints and tested coordinated bipedal kinematics under real load." aria-label="View Bipedal Bot details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7: Humanoid Head -->
+        <article class="proj-card" data-category="robotics">
+          <div class="proj-thumb">
+            <img src="assets/robot-head.jpg" alt="Interactive Robot Head" />
+            <span class="proj-cat">ROBOTICS</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>Interactive Humanoid Head</h3>
+              <span class="proj-sub">Animated Display Eyes &amp; Enclosure</span>
+            </div>
+            <p class="proj-desc">Finished a multi-part 3D-printed shell and fitted dual OLED eyes, glowing LED rings, and a camera mount inside tight clearances with clean, serviceable wiring.</p>
+            <div class="proj-footer">
+              <span class="tag-pill">Mechatronics</span>
+              <button class="circle-arrow-btn details-btn" data-img="assets/robot-head.jpg" data-title="Interactive Humanoid Robot Head" data-story="Printed, hand-finished, and packaged a multi-part humanoid head enclosure where every millimeter counted — mounting dual animated OLED eye displays, illuminated side LED rings, and a camera port inside tight internal geometry with clean, strain-relieved wiring." data-desc="Designed and built a custom 3D-printed humanoid head housing integrating dual animated OLED eye displays, illuminated side LED rings, forward camera mounting, and clean internal harness routing. Iterated shell clearances and internal standoffs so every subassembly stays accessible without pinched leads." aria-label="View Robot Head details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8: Leg Mechanisms -->
+        <article class="proj-card" data-category="robotics">
+          <div class="proj-thumb">
+            <img src="assets/robot-workbench.jpg" alt="Bipedal Leg Bench Testing" />
+            <span class="proj-cat">BENCH VALIDATION</span>
+          </div>
+          <div class="proj-body">
+            <div class="proj-top">
+              <h3>Bipedal Leg Mechanisms</h3>
+              <span class="proj-sub">Actuator &amp; Power Bench Testing</span>
+            </div>
+            <p class="proj-desc">Live-tested high-torque leg rigs for hours on the R&amp;D workbench, catching power brownouts across driver boards and stiffening linkages against flex and backlash.</p>
+            <div class="proj-footer">
+              <span class="tag-pill">Hardware Testing</span>
+              <button class="circle-arrow-btn details-btn" data-img="assets/robot-workbench.jpg" data-title="Bipedal Leg Mechanisms & Bench Testing" data-story="Put high-torque bipedal leg assemblies through sustained R&D bench cycles under load — watching current draw on bench power supplies, tracing voltage sag across servo driver boards, and tightening mechanical linkages against flex and gear backlash." data-desc="Dedicated R&D bench-validation rig for high-torque bipedal leg mechanisms. Tested sustained actuation cycles with bench power supplies and servo driver boards, resolved power-rail brownouts under multi-servo peak loads, and reinforced mechanical linkages for repeatable motion." aria-label="View Leg Rig details">&#8599;</button>
+            </div>
+          </div>
+        </article>
+            </div>
+              <div class="tedy-scroll-cue" id="tedyScrollCue" aria-hidden="true">
+                <span>SCROLL TO EXPLORE DECK</span>
+                <span class="cue-arrow">&#8595;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Expertise (Clean 4-Card Architectural Grid) -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">03 / TECHNICAL STACK</span>
+        <h2 class="section-title">Skills &amp; Expertise</h2>
+        <p class="section-sub">Core engineering disciplines applied across hardware R&amp;D, integration, diagnostics, and rapid fabrication.</p>
+      </div>
+      <div class="carousel-shell">
+        <button class="slide-nav prev" id="skillsPrev" aria-label="Previous skill">&#10094;</button>
+        <div class="cards-viewport">
+          <div class="cards-track" id="skillsTrack">
+            <div class="skill-box">
+              <span class="card-index">SYS // 01</span>
+              <h3>Robotics &amp; UAV Hardware</h3>
+              <div class="skill-chips">
+                <span>ESP32 / ESP32-S3</span><span>Custom Flight Controllers</span><span>BLDC Motors &amp; ESCs</span>
+                <span>Multi-DOF Servos</span><span>IMU / GPS / Sensors</span><span>PWM / UART / I2C / SPI</span>
+                <span>Betaflight / GUI Tuning</span>
+              </div>
+            </div>
+            <div class="skill-box">
+              <span class="card-index">SYS // 02</span>
+              <h3>EV &amp; Power Systems</h3>
+              <div class="skill-chips">
+                <span>EV Architecture &amp; Powertrain</span><span>Battery &amp; BMS Fundamentals</span><span>HV Battery Safety</span>
+                <span>Wiring Harnesses</span><span>Power Distribution</span><span>Vehicle Diagnostics &amp; PDI</span>
+                <span>Multimeter Fault Tracing</span>
+              </div>
+            </div>
+            <div class="skill-box">
+              <span class="card-index">SYS // 03</span>
+              <h3>CAD, Fabrication &amp; Testing</h3>
+              <div class="skill-chips">
+                <span>Autodesk Fusion 360</span><span>FDM 3D Printing</span><span>CoreXY Motion Calibration</span>
+                <span>Step-Dir 2D Plotters</span><span>Fiberglass Molding</span><span>Soldering &amp; Crimping</span>
+                <span>Bench &amp; Field Validation</span>
+              </div>
+            </div>
+            <div class="skill-box">
+              <span class="card-index">SYS // 04</span>
+              <h3>R&amp;D Workflow &amp; Docs</h3>
+              <div class="skill-chips">
+                <span>Hardware User Manuals</span><span>BOM &amp; Pinout Mapping</span><span>Root-Cause Failure Analysis</span>
+                <span>Prototype Assembly</span><span>Technical Training &amp; Mentoring</span><span>AI-Assisted Test Scripts</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="slide-nav next" id="skillsNext" aria-label="Next skill">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 4: Education & Experience | Work Process | Crimson Quote Panel -->
+  <section class="editorial-tri-band" id="qualifications">
+    <div class="container editorial-tri-grid">
+      <!-- Column 1: Education, Experience & Skills -->
+      <div class="tri-col tri-edu">
+        <div class="tri-head">
+          <span class="section-tag">04 / CREDENTIALS</span>
+          <h2 class="section-title">Education &amp; Experience</h2>
+        </div>
+
+        <div class="edu-block">
+          <span class="tri-sublabel">EXPERIENCE</span>
+
+          <div class="edu-row">
+            <div>
+              <strong>QMark Technolabs &mdash; R&amp;D Engineer / Trainer</strong>
+              <small>13 Months (4m Internship + 9m Full-Time) &bull; Robotic assemblies, embedded hardware &amp; technical training</small>
+            </div>
+            <span class="edu-date">13 MONTHS</span>
+          </div>
+
+          <div class="edu-row">
+            <div>
+              <strong>Luminar Technolab &mdash; Fusion 360 CAD Trainer &amp; Project Mentor</strong>
+              <small>Fusion 360 CAD training, 3D printing &amp; mentoring students on hardware/robotics projects</small>
+            </div>
+            <span class="edu-date">TRAINER</span>
+          </div>
+
+          <div class="edu-row">
+            <div>
+              <strong>Indus Motors &amp; Sree Gokulam Tata Motors</strong>
+              <small>Automotive Internships (Thevara &amp; Ambattukavu) &bull; Electrical checks, diagnostics &amp; PDI workflows</small>
+            </div>
+            <span class="edu-date">INTERN</span>
+          </div>
+        </div>
+
+        <div class="edu-block">
+          <span class="tri-sublabel">EDUCATION &amp; CERTIFICATION</span>
+
+          <div class="edu-row">
+            <div>
+              <strong>IIT Palakkad (IPTIF) &mdash; EV Service &amp; Maintenance</strong>
+              <small>With Devise Electronics &amp; LFEI &bull; EV powertrain, HV battery safety, BMS &amp; diagnostics</small>
+            </div>
+            <span class="edu-date">MAR 2026</span>
+          </div>
+
+          <div class="edu-row">
+            <div>
+              <strong>Diploma in Automobile Engineering</strong>
+              <small>Government Polytechnic College, Kalamassery</small>
+            </div>
+            <span class="edu-date">APR 2025</span>
+          </div>
+        </div>
+
+        <div class="edu-skills-wrap">
+          <span class="tri-sublabel">CORE CAPABILITIES</span>
+          <div class="editorial-skill-pills">
+            <span>ESP32-S3 / PCB</span>
+            <span>FLIGHT CONTROLLERS</span>
+            <span>BLDC &amp; ESCs</span>
+            <span>EV POWERTRAIN</span>
+            <span>BMS DIAGNOSTICS</span>
+            <span>FUSION 360 CAD</span>
+            <span>COREXY 3D PRINT</span>
+            <span>WIRING HARNESS</span>
+            <span>BETAFLIGHT</span>
+            <span>FIELD TESTING</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: 01..05 Engineering Work Process -->
+      <div class="tri-col tri-process">
+        <div class="tri-head">
+          <span class="section-tag">05 / METHODOLOGY</span>
+          <h2 class="section-title">Work Process</h2>
+        </div>
+
+        <div class="work-process-list">
+          <div class="wp-item process-step">
+            <span class="wp-num">01</span>
+            <span class="wp-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </span>
+            <div>
+              <strong>RESEARCH &amp; REQUIREMENTS</strong>
+              <p>Define payload, voltage, thermal margins, and mechanical constraints.</p>
+            </div>
+          </div>
+
+          <div class="wp-item process-step">
+            <span class="wp-num">02</span>
+            <span class="wp-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
+            </span>
+            <div>
+              <strong>CAD &amp; SCHEMATICS</strong>
+              <p>Model chassis &amp; enclosures in Fusion 360; map PCBs, pinouts &amp; harnesses.</p>
+            </div>
+          </div>
+
+          <div class="wp-item process-step">
+            <span class="wp-num">03</span>
+            <span class="wp-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </span>
+            <div>
+              <strong>FABRICATE &amp; PRINT</strong>
+              <p>FDM print parts, mold composites, weld frames, and solder custom PCBs.</p>
+            </div>
+          </div>
+
+          <div class="wp-item process-step">
+            <span class="wp-num">04</span>
+            <span class="wp-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <div>
+              <strong>INTEGRATE &amp; TUNE</strong>
+              <p>Wire powertrains, calibrate steppers &amp; PID loops, and flash firmware.</p>
+            </div>
+          </div>
+
+          <div class="wp-item process-step">
+            <span class="wp-num">05</span>
+            <span class="wp-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </span>
+            <div>
+              <strong>BENCH &amp; FIELD VALIDATION</strong>
+              <p>Stress-test thermals, range, flight stability, and document user manuals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 3: Crimson Editorial Quote Panel -->
+      <aside class="tri-col tri-quote-card">
+        <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+        <blockquote class="quote-copy">
+          Talent sparks the idea, but <em>relentless hard work</em>, failed prototypes, and <em>late-night grit</em> is the only thing that <strong>pays off</strong>.
+        </blockquote>
+        <div class="quote-sign">Athul Vinod</div>
+        <div class="quote-footer">
+          <span>OPEN FOR HARDWARE R&amp;D<br />OPPORTUNITIES.</span>
+          <a href="#contact" class="quote-star-link" aria-label="Jump to contact">&#10022;</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Press Cuttings & Certifications (Clean Curated Gallery Grid) -->
+  <section class="section section-dark" id="certificates">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">05 / RECOGNITION &amp; CREDENTIALS</span>
+        <h2 class="section-title">VELKYN Press &amp; IIT Palakkad Certification</h2>
+        <p class="section-sub">National automotive press (CarToq), state newspaper features on VELKYN, and official EV certification from IIT Palakkad (IPTIF). Click any item to read full-screen.</p>
+      </div>
+
+      <div class="carousel-shell">
+        <button class="slide-nav prev" id="pressPrev" aria-label="Previous item">&#10094;</button>
+        <div class="cards-viewport">
+          <div class="cards-track" id="pressTrack">
+        <div class="press-card" data-img="assets/velkyn-side-hd.png" data-title="CarToq National Feature — 21-Year-Old Kerala Student Builds Custom Electric Motorcycle" data-desc="Featured on CarToq covering the hand-built VELKYN electric motorcycle: custom GI trellis frame, molded fiberglass panels, hub BLDC motor, 48V LFP pack (70 km range), 3 ride modes, reverse assist, remote start/stop, and anti-theft system." data-link="https://www.cartoq.com/bike-life/21-year-old-kerala-student-builds-custom-electric-motorcycle/" data-link-label="Read CarToq Article">
+          <img src="assets/velkyn-side-hd.png" alt="CarToq VELKYN Feature" />
+          <div class="press-meta"><span>CARTOQ &bull; NATIONAL AUTO PRESS</span><strong>Custom Electric Motorcycle Story &#8599;</strong></div>
+        </div>
+        <div class="press-card" data-img="assets/press-mathrubhumi.jpg" data-title="Mathrubhumi Newspaper Feature" data-desc="'ഇതാ, സ്വപ്നച്ചിറകിലേറി അതുൽ' — Feature on Athul Vinod's hand-built VELKYN electric motorcycle.">
+          <img src="assets/press-mathrubhumi.jpg" alt="Mathrubhumi VELKYN Feature" />
+          <div class="press-meta"><span>MATHRUBHUMI</span><strong>VELKYN E-Bike Feature</strong></div>
+        </div>
+        <div class="press-card" data-img="assets/press-kaumudi.jpg" data-title="Kerala Kaumudi Special (06 Oct 2025)" data-desc="'അതുലിന്റെ ജീവിതം അതുല്യം' — Coverage of VELKYN build, BLDC hub upgrade, and robotics career.">
+          <img src="assets/press-kaumudi.jpg" alt="Kerala Kaumudi VELKYN Feature" />
+          <div class="press-meta"><span>KERALA KAUMUDI &bull; OCT 2025</span><strong>Kaumudi Special</strong></div>
+        </div>
+        <div class="press-card" data-img="assets/press-janmabhumi.jpg" data-title="Janmabhumi Newspaper Feature" data-desc="Coverage of 100 kg, 70 km range hand-built electric motorcycle & drone builds.">
+          <img src="assets/press-janmabhumi.jpg" alt="Janmabhumi VELKYN Feature" />
+          <div class="press-meta"><span>JANMABHUMI</span><strong>70 km Range E-Bike Story</strong></div>
+        </div>
+        <div class="press-card" data-img="assets/velkyn-rider.jpg" data-title="Athul Vinod with VELKYN" data-desc="Hand-built matte-black & red trellis electric streetfighter.">
+          <img src="assets/velkyn-rider.jpg" alt="Athul Vinod with VELKYN" />
+          <div class="press-meta"><span>CREATOR &amp; MACHINE</span><strong>Athul with VELKYN</strong></div>
+        </div>
+        <div class="press-card" data-img="assets/cert-iptif.jpg" data-title="IIT Palakkad (IPTIF) EV Certification" data-desc="Certificate Course in EV Service & Maintenance (March 2026) — IIT Palakkad IPTIF, Devise Electronics & LFEI.">
+          <img src="assets/cert-iptif.jpg" alt="IIT Palakkad IPTIF Certificate" />
+          <div class="press-meta"><span>IIT PALAKKAD &bull; MAR 2026</span><strong>EV Service &amp; Maintenance</strong></div>
+        </div>
+        <div class="press-card" data-img="assets/cert-ceremony.jpg" data-title="IIT Palakkad Certificate Ceremony" data-desc="Receiving the EV Service & Maintenance certificate on stage at IIT Palakkad.">
+          <img src="assets/cert-ceremony.jpg" alt="IIT Palakkad Certificate Ceremony" />
+          <div class="press-meta"><span>IIT PALAKKAD</span><strong>Certificate Presentation</strong></div>
+        </div>
+        <div class="press-card" data-img="assets/cert-group.jpg" data-title="IIT Palakkad IPTIF Cohort" data-desc="EV Service & Maintenance Training Programme cohort with faculty & industry mentors.">
+          <img src="assets/cert-group.jpg" alt="IIT Palakkad Cohort" />
+          <div class="press-meta"><span>IIT PALAKKAD &bull; DEVISE</span><strong>Training Cohort</strong></div>
+        </div>
+          </div>
+        </div>
+        <button class="slide-nav next" id="pressNext" aria-label="Next item">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Contact Editorial Band -->
+  <section class="horizon-contact" id="contact">
+    <div class="horizon-glow" aria-hidden="true"></div>
+    <div class="container horizon-inner">
+      <div class="contact-editorial-grid">
+        <!-- Left Pitch -->
+        <div class="contact-pitch">
+          <span class="section-tag">06 / DIRECT CONTACT &amp; HIRING</span>
+          <h2 class="horizon-title">CONNECT WITH<br />ME</h2>
+          <p class="contact-blurb">
+            Currently open for full-time Robotics R&amp;D, UAV integration, and EV hardware engineering roles. Ready to engineer reliable physical systems that perform in the field.
+          </p>
+          <div class="horizon-actions">
+            <a href="mailto:vinodathul203@gmail.com" class="omni-pill">
+              <span>Email Me Directly</span>
+              <span class="pill-arrow">&#8599;</span>
+            </a>
+            <a href="assets/Athul-Vinod-Resume.pdf" target="_blank" rel="noopener" class="btn-outline-pill">
+              <span>Download Resume</span>
+              <span>&#8595;</span>
+            </a>
+          </div>
+          <span class="horizon-tag">AVAILABLE FOR R&amp;D &amp; HARDWARE ROLES</span>
+        </div>
+
+        <!-- Middle Contact List -->
+        <div class="contact-rows-col">
+          <div class="contact-line-item hire-card">
+            <span class="contact-ring-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </span>
+            <div class="contact-line-body">
+              <small>DIRECT EMAIL</small>
+              <a href="mailto:vinodathul203@gmail.com" class="hire-value">vinodathul203@gmail.com</a>
+            </div>
+            <button class="copy-chip" data-copy="vinodathul203@gmail.com" type="button">Copy</button>
+          </div>
+
+          <div class="contact-line-item hire-card">
+            <span class="contact-ring-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div class="contact-line-body">
+              <small>PHONE / WHATSAPP</small>
+              <a href="tel:+919074693738" class="hire-value">+91 9074693738</a>
+            </div>
+            <button class="copy-chip" data-copy="+91 9074693738" type="button">Copy</button>
+          </div>
+
+          <a href="https://www.linkedin.com/in/athulvinod-in" target="_blank" rel="noopener" class="contact-line-item hire-card hire-card-link">
+            <span class="contact-ring-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2 2 0 0 1 4 0v3"/></svg>
+            </span>
+            <div class="contact-line-body">
+              <small>LINKEDIN</small>
+              <span class="hire-value">linkedin.com/in/athulvinod-in</span>
+            </div>
+            <span class="hire-arrow">&#8599;</span>
+          </a>
+
+          <div class="contact-line-item hire-card">
+            <span class="contact-ring-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div class="contact-line-body">
+              <small>LOCATION</small>
+              <span class="hire-value">Kochi, Kerala, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Hardware Showcase Frame -->
+        <div class="contact-mockup-card">
+          <div class="mockup-screen">
+            <img src="assets/velkyn-front.jpg" alt="VELKYN &amp; Hardware R&amp;D" />
+            <div class="mockup-overlay">
+              <span class="mockup-kicker">HARDWARE R&amp;D</span>
+              <strong>I ENGINEER<br />PHYSICAL<br />SYSTEMS.</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Minimal Maker & Creative Channels Strip -->
+      <div class="maker-channels">
+        <span class="channels-label">BUILD LOGS &amp; CHANNELS</span>
+        <div class="channels-strip">
+          <a href="https://instagram.com/techno_craft__" target="_blank" rel="noopener" class="channel-pill">
+            <strong>Techno Craft</strong><span>@techno_craft__</span>
+          </a>
+          <a href="https://www.instagram.com/_littlemakers._?avpt=MWV4eWJ6MW1sd2lncA==" target="_blank" rel="noopener" class="channel-pill">
+            <strong>Little Makers (3D)</strong><span>@_littlemakers._</span>
+          </a>
+          <a href="https://youtube.com/@athul_art" target="_blank" rel="noopener" class="channel-pill">
+            <strong>YouTube</strong><span>@athul_art</span>
+          </a>
+          <a href="https://instagram.com/art_lab_12_" target="_blank" rel="noopener" class="channel-pill">
+            <strong>Art Lab 12</strong><span>@art_lab_12_</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>Athul Vinod</strong> &nbsp;&bull;&nbsp; &copy; 2026 Athul Vinod. Kochi, Kerala.</span>
+      <span class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <span class="slashes">/////</span>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Case Study / Zoom Modal -->
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <a id="modalPdf" href="#" target="_blank" rel="noopener" class="omni-pill" style="display:none;margin-top:14px;">
+          <span>Open Hardware Manual (PDF)</span>
+          <span class="pill-arrow">&#8599;</span>
+        </a>
+        <a id="modalLink" href="#" target="_blank" rel="noopener" class="omni-pill" style="display:none;margin-top:14px;">
+          <span id="modalLinkText">Read Full Article</span>
+          <span class="pill-arrow">&#8599;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
