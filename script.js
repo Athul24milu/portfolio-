@@ -753,7 +753,15 @@ function openModal({ img, title, desc, pdf, link, linkLabel }) {
   if (!modal) return;
   modalImg.src = img;
   modalTitle.textContent = title || '';
-  modalDesc.textContent = desc || '';
+  if (modalDesc) {
+    modalDesc.innerHTML = '';
+    const paragraphs = (desc || '').split(/\n\s*\n/).filter(Boolean);
+    paragraphs.forEach((text) => {
+      const p = document.createElement('p');
+      p.textContent = text.trim();
+      modalDesc.appendChild(p);
+    });
+  }
   if (pdf) {
     modalPdf.href = pdf;
     modalPdf.style.display = 'inline-flex';

@@ -1529,12 +1529,13 @@ h1, h2, h3, .brand-name { font-family: 'Space Grotesk', sans-serif; }
 /* Modal */
 .modal { position: fixed; inset: 0; z-index: 200; background: rgba(6, 6, 7, 0.94); display: none; place-items: center; padding: 20px; }
 .modal.open { display: grid; }
-.modal-card { position: relative; background: var(--bg-2); border: 1px solid var(--border-accent); max-width: 780px; width: 100%; overflow: hidden; border-radius: 12px; }
-.modal-card img { width: 100%; max-height: 58vh; object-fit: contain; background: #040405; display: block; }
-.modal-body { padding: 22px; }
-.modal-body h3 { margin-bottom: 8px; }
-.modal-body p { color: var(--muted); }
-.modal-close { position: absolute; top: 12px; right: 16px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: rgba(6, 6, 7, 0.9); color: var(--text); font-size: 1.4rem; cursor: pointer; }
+.modal-card { position: relative; background: var(--bg-2); border: 1px solid var(--border-accent); max-width: 780px; width: 100%; max-height: 90vh; overflow-y: auto; border-radius: 12px; }
+.modal-card img { width: 100%; max-height: 46vh; object-fit: contain; background: #040405; display: block; }
+.modal-body { padding: 24px 26px; }
+.modal-body h3 { margin-bottom: 12px; }
+.modal-body p { color: var(--muted); line-height: 1.68; }
+.modal-desc { display: flex; flex-direction: column; gap: 12px; }
+.modal-close { position: absolute; top: 12px; right: 16px; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: rgba(6, 6, 7, 0.9); color: var(--text); font-size: 1.4rem; cursor: pointer; }
 .modal-close:hover { border-color: var(--cyan); color: var(--cyan); }
 
 .word-wrap { display: inline-block; overflow: hidden; vertical-align: bottom; }
