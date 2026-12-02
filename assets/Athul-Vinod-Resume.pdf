@@ -1,110 +1,905 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 8 0 R
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Athul Vinod)
+/CreationDate (D\07220261201090718\05305\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261201090718\05305\04700\047)
+/Subject (Robotics R\046D Engineer\054 UAV \046 FPV Systems\054 Embedded Hardware\054 Electromechanical Prototyping)
+/Title (Athul Vinod \174 Robotics \046 UAV R\046D Engineer Resume)
+/Trapped (\057False)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 11 0 R
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Contents 16 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 12 0 R 13 0 R 14 0 R 15 0 R ]
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (tel:+919074693738)
->> /Border [ 0 0 0 ] /Rect [ 229.4055 710.96 290.7315 721.76 ] /Subtype /Link /Type /Annot
+/Length 10411
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 738.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 20 Tf 23 TL 216.93 0 Td (Athul Vinod) Tj T* -216.93 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 723.76 cm
+q
+BT 1 0 0 1 0 2.7 Tm 76.19265 0 Td 12 TL /F3 9.3 Tf 0 0 0 rg (Robotics R) Tj (&) Tj (D Engineer | UAV & FPV Systems | Embedded Hardware | Electromechanical Prototyping) Tj T* -76.19265 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 709.76 cm
+q
+BT 1 0 0 1 0 3 Tm 21.5918 0 Td 12 TL /F3 8.5 Tf 0 0 0 rg (Ernakulam / Kochi, India 682006 | ) Tj (+91 9074693738) Tj ( | ) Tj (vinodathul203@gmail.com) Tj ( | ) Tj (linkedin.com/in/athulvinod-in) Tj ( | ) Tj (athulvinod-portfolio.vercel.app) Tj T* -21.5918 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 689.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 687.76 m 576 687.76 l S
+q
+1 0 0 1 36 633.96 cm
+q
+BT 1 0 0 1 0 39.5 Tm 12.2 TL /F3 9.3 Tf 0 0 0 rg (Robotics & UAV R) Tj (&) Tj (D Engineer specializing in the design, development, and prototyping of intelligent electromechanical systems. Hands-on) Tj T* (experience in custom UAV electronics, flight controller development, robotic mechanisms, embedded systems, and electric vehicle platforms.) Tj T* (Skilled in translating engineering concepts into functional hardware through 3D CAD design, PCB integration, system debugging, and) Tj T* (performance testing. Driven by practical innovation, rapid prototyping, and solving complex engineering challenges.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 613.96 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (CORE ROBOTICS & UAV COMPETENCIES) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 611.96 m 576 611.96 l S
+q
+1 0 0 1 36 534.46 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 60 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (UAV & Flight Control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 60 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (Robotics & Embedded Hardware) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360 60 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (CAD, Fabrication & EV Systems) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 48.2 Tm 11.4 TL /F3 8.8 Tf 0 0 0 rg (\177 Pixhawk & ESP32-S3 Flight Controllers) Tj  T* (\177 Hexacopter & Micro-Whoop UAVs) Tj  T* (\177 BLDC Motors, ESCs & LiPo / 1S Power) Tj  T* (\177 GPS, Telemetry & IMU Sensor Integration) Tj  T* (\177 Semi-Autonomous & PID Flight Tuning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 1 cm
+q
+BT 1 0 0 1 0 48.2 Tm 11.4 TL /F3 8.8 Tf 0 0 0 rg (\177 Bipedal & Multi-DOF Servo Mechanisms) Tj  T* (\177 Custom PCB Layout & Pinout Integration) Tj  T* (\177 PWM / UART / I2C / SPI Communication) Tj  T* (\177 Wiring Harnesses & Power Distribution) Tj  T* (\177 Bench Testing & Root-Cause Debugging) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360 1 cm
+q
+BT 1 0 0 1 0 48.2 Tm 11.4 TL /F3 8.8 Tf 0 0 0 rg (\177 Autodesk Fusion 360 Mechanical CAD) Tj  T* (\177 CoreXY 3D Printing & Step-Dir Plotters) Tj  T* (\177 Bench & Outdoor Flight Validation) Tj  T* (\177 Hardware Manuals & BOM Mapping) Tj  T* (\177 EV Powertrain, HV Safety & BMS) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 36 514.46 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 512.46 m 576 512.46 l S
+q
+1 0 0 1 36 495.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (QMark Technolabs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 370.8 495.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 9 Tf 11.8 TL 63.126 0 Td (13 Months \(4m Intern + 9m Full-Time\)) Tj T* -63.126 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 484.16 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.5 TL /F4 9.1 Tf 0 0 0 rg (Research & Development Engineer / Trainer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 414 484.16 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 110.997 0 Td (Kochi, Kerala) Tj T* -110.997 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 470.36 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Designed, prototyped, and validated hardware architectures for custom robotic assemblies, multi-DOF mechanisms, and UAV platforms.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 457.56 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Integrated ESP32 microcontrollers, IMUs, actuators, and supporting power electronics into functional physical prototypes.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 444.76 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Executed complete electrical harnessing, power distribution, root-cause troubleshooting, and iterative bench testing.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 431.96 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Conducted technical training and mentoring on microcontroller programming, sensor interfacing, and hands-on robotics concepts.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 414.16 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (Luminar Technolab) Tj T* ET
+Q
+Q
+q
+1 0 0 1 414 414.46 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 110.997 0 Td (Kochi, Kerala) Tj T* -110.997 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 402.66 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.5 TL /F4 9.1 Tf 0 0 0 rg (Fusion 360 CAD Trainer & Project Mentor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 388.86 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Instructed students in Autodesk Fusion 360 covering 3D modeling, parametric assemblies, and rapid prototyping workflows.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 376.06 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Mentored students from concept to working prototypes on robotics, embedded systems, and mechanical hardware projects.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 357.06 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (SELECTED UAV, ROBOTICS & ENGINEERING PROJECTS) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 355.06 m 576 355.06 l S
+q
+1 0 0 1 36 338.26 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (ESP FPV \(MATRIX40\): Custom 1S Flight Controller PCB & Micro-Whoop UAV) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 338.56 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 44.775 0 Td (Custom PCB | ESP32-S3) Tj T* -44.775 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 313.66 cm
+q
+BT 1 0 0 1 0 14.5 Tm 11.8 TL /F3 9.1 Tf 0 0 0 rg (Engineered a 40) Tj (\327) Tj (40 mm custom 1S flight-controller PCB \(XIAO ESP32-S3, MPU-6050 IMU, AT7456E OSD, 5V boost, 4 switched-negative) Tj T* (motor outputs\) with a custom 3D-printed micro-whoop airframe and authored a 6-page hardware user manual.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 297.36 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (Hexacopter UAV: Semi-Autonomous 6-Rotor Platform \(Pixhawk\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 297.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 41.292 0 Td (Pixhawk | Telemetry UAV) Tj T* -41.292 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 272.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F3 9.1 Tf 11.8 TL (Assembled, wired, and field-tested a semi-autonomous 6-rotor hexacopter built around a Pixhawk flight controller, telemetry module, GPS module,) Tj T* (BLDC motors, ESCs, and power distribution for stabilized outdoor flight validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 256.46 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (Bipedal Humanoid Prototype, Interactive Head & Leg Bench Test Rig) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 256.76 cm
+q
+BT 1 0 0 1 0 2.5 Tm 30.753 0 Td 11.5 TL /F4 9 Tf 0 0 0 rg (CAD & Multi-DOF Robotics) Tj T* -30.753 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 231.86 cm
+q
+BT 1 0 0 1 0 14.5 Tm -0.036067 Tw 11.8 TL /F3 9.1 Tf 0 0 0 rg (Modeled structural links in Fusion 360, fabricated FDM 3D-printed shells and joints, assembled multi-DOF high-torque servo legs, animated OLED) Tj T* 0 Tw (eye displays, and validated power and actuator behavior on the R) Tj (&) Tj (D bench.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 215.56 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (CoreXY 3D Printer & Synchronized 2D Step-Dir Plotter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 215.86 cm
+q
+BT 1 0 0 1 0 2.5 Tm 17.748 0 Td 11.5 TL /F4 9 Tf 0 0 0 rg (Mechatronics & Motion Control) Tj T* -17.748 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 190.96 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F3 9.1 Tf 11.8 TL (Built and calibrated a 2020-extrusion CoreXY 3D printer \(dual-Z linear rods, PEI bed, Bowden hotend\) and custom step-direction stepper-control) Tj T* (hardware for synchronized 2D plotting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 174.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (VELKYN: Hand-Built Custom Electric Motorcycle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 174.96 cm
+q
+BT 1 0 0 1 0 2.5 Tm 28.215 0 Td 11.5 TL /F4 9 Tf 0 0 0 rg (EV Systems | 4) Tj (\327 Media Press) Tj T* -28.215 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 150.06 cm
+q
+BT 1 0 0 1 0 14.5 Tm 11.8 TL /F3 9.1 Tf 0 0 0 rg (Hand-built a ~100 kg custom electric streetfighter with GI-pipe trellis chassis, molded fiberglass body, hub BLDC powertrain, and 48V LFP pack) Tj T* (\(50 to 70 km range\); featured in CarToq, Mathrubhumi, Kerala Kaumudi & Janmabhumi.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 127.56 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (EDUCATION, CERTIFICATIONS & AUTOMOTIVE INTERNSHIPS) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 125.56 m 576 125.56 l S
+q
+1 0 0 1 36 108.76 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (EV Service & Maintenance Certification, IIT Palakkad \(IPTIF\), Devise Electronics & LFEI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 489.6 108.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 9 Tf 11.8 TL 42.66 0 Td (March 2026) Tj T* -42.66 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 97.36 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.9 Tf 11.4 TL (Covered EV powertrain architecture, diagnostics, troubleshooting, high-voltage battery safety, and BMS fundamentals.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 82.06 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (Diploma in Automobile Engineering, Government Polytechnic College, Kalamassery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 489.6 82.06 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 9 Tf 11.8 TL 47.151 0 Td (April 2025) Tj T* -47.151 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 70.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.9 Tf 11.4 TL (Core foundation in vehicle systems, electrical diagnostics, mechanical design, and workshop engineering.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 55.36 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (Automotive Industry Internships, Indus Motors \(Thevara\) & Sree Gokulam Tata Motors \(Ambattukavu\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 489.6 55.36 cm
+q
+BT 1 0 0 1 0 2.8 Tm 29.403 0 Td 11.8 TL /F3 9 Tf 0 0 0 rg (May/Jun & Apr) Tj T* -29.403 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 43.96 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.9 Tf 11.4 TL (Assisted with vehicle electrical-system checks, fault diagnostics, servicing, and Pre-Delivery Inspection \(PDI\) workflows.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (mailto:vinodathul203@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 297.0315 710.96 395.5725 721.76 ] /Subtype /Link /Type /Annot
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
 >>
 endobj
 7 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/athulvinod-in)
->> /Border [ 0 0 0 ] /Rect [ 401.8725 710.96 509.6295 721.76 ] /Subtype /Link /Type /Annot
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Annots [ 5 0 R 6 0 R 7 0 R ] /Contents 13 0 R /MediaBox [ 0 0 612 792 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/PageMode /UseNone /Pages 12 0 R /Type /Catalog
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 11 0 obj
 <<
-/Author (Athul Vinod) /CreationDate (D:20261201090718+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261201090718+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Robotics R&D Engineer, UAV & FPV Systems, Embedded Hardware, Electromechanical Prototyping) /Title (Athul Vinod | Robotics & UAV R&D Engineer Resume) /Trapped /False
 >>
 endobj
 12 0 obj
 <<
-/Count 1 /Kids [ 9 0 R ] /Type /Pages
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 177.5693 710.96 235.4883 721.76 ]
+/A <<
+/Type /Action
+/S /URI
+/URI (tel\072\053919074693738)
+>>
 >>
 endobj
 13 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 4197
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 241.4383 710.96 334.5048 721.76 ]
+/A <<
+/Type /Action
+/S /URI
+/URI (mailto\072vinodathul203\100gmail\056com)
+>>
+>>
+endobj
+14 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 340.4548 710.96 442.2253 721.76 ]
+/A <<
+/Type /Action
+/S /URI
+/URI (https\072\057\057www\056linkedin\056com\057in\057athulvinod\055in)
+>>
+>>
+endobj
+15 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Border [ 0 0 0 ]
+/Rect [ 448.1753 710.96 554.4083 721.76 ]
+/A <<
+/Type /Action
+/S /URI
+/URI (https\072\057\057athulvinod\055portfolio\056vercel\056app\057)
+>>
+>>
+endobj
+16 0 obj
+<<
+/Length 10490
 >>
 stream
-Gau0F>Bedl&q801kbfD5#:[5,0!d3h5u*daRfVNjm.!^n2+V4KXltASS2pK$\#NXF!X-NbbfP]Y5Z64ql`\%&7OK,Pe&>*1,ij8;hV[Nb2ooGsoX<I#Md'XDhL'aH(K[%GdPZAd[fb7"gR<@K=hfMLp$,s4=bQ8eK,>Lja>!-=L>Gf)-@ECDajhO*npijt&U3,p`?/X\0;?rLJ2Mh1J,AOMB!q'`Ee`;e"hPdTmi*9?4op)A"X?^h=&$&r1mM=jpl]:(PEM>9qs(<]2'R4Np*7Qine_*aGT^qHc1HS2[qWk!']-16-$*ASP)hG>T4u13]mr+G_F*I12"DY*OD2QfSo%t%>$%loS(?eneo,_,`3Rihc)u6VftLg:'%*U>TFcJ@M*%<d,3-c;.I$I5:$[>;da=]`3pCG9G,K7F0'.H1LE"GD`Uk"9q4De#rBPLMG]6[@7o.A%,Q-c=+2&ILLg(TYWncGe]?0A6YQ"ZgN"SaoJ<KR'C-&uAZ01`KrS?CtbWelMKA#_TWl7$iEO-0o<6HK3D^)_s(RGMdeZE-\A:@pMBr_-O9_;<mXjIUN!c5Ob&3>ZP1hMbD"92/I$1T7'H&T6ap"*%KIW&?(j,c]4MpTNknIAHMYMeu1"bFFCcNu\M?RkTG!_O[r<Hsdh/+tQ,M9dB$iJLC%Aipc.((YundhZ*&PJ)o74G(%o!,UJt-]nn%@`:0W>?JEjMRB;2nu6TmL3^KH0G4UI>O_i4X%\sHq65N&,*:/"Ke(MA<eLeZ#"'@GB.:F:aXW@Abi]QtlBSt8o+IXu4^sGmE%n</3#u=`:otCgGI._Ci:CNoL?GaoR?]34)`3RaGVYSZ*@_pQre<jP\V2#"=;V/,7hOVmO%a6Rn)['NSoWTpBR:R$m+]6=*X.n*2;<hYEGObc?t`(>8d(IW@L'^-rQHUpqs4-uGW7?Q34tkWm=fsI*8C'X[Y_0Id`",,093JtAO:ZUfXdf+eFr06p!?6"CF!l0Z#omqh)_4;JrV-6LD$%'USmk#H_&ma4_":Eg%t.0!3[tp6^P#O"JTkkWoT[T&H<iUf']M,Z!=p%Vk2Vs?gpq]G0/86k0`?>>\lS]%:sDuKGJaE>[?\)ER./KNB02IJ.LM"M=2]pq9@q^7XuLcH[RsoOpUK3"K9,-%l'T`rffcUdcY/`T362Ra+rol72EZU+j6$#>X"a,-?Bs!4FnDOmGW]0jt-.i6([V&LHNUWVW1P<as)m]-+FO458M4R5@uP;!JD[.11(pThge/;L6G3JN<]Xu-0HI.h9mn$1GfuL-N%l;bNWpY#i+UZ$oSn>)ajB\T8k'p@@0OgD@UR[bnj=]aGj;j1(bC_3Z7`B;"?A[\E=b;K*OCJbQg)N37!g4bu7)$-"EP&!^@Gp9Hu7c'=l4`g^*\naf_Y[7QHDR:Y;#kOn>R0CglruA$If['/C#AQ5u`&3r,)skF'Ko>6S%KTG"k2JZP*mKLRs20Tao\'6k6nqJLL3ls(-6W+8*AL6&R$l&'$XkNg55nU;3;%nPU+Rn<9QHH?(@[:`uWHi!lI[m83F9<KpS*-$D=DlK<!Amp"^@=A&pKc0=cgO>^?j9]eeGS(JMnhdCu<.nI.=fWq%.Kj_$;TDaZUJiud\d8KRAR7tMYM,]&>tIG5,5i&Q('Mds&)$!TSPlTGgJj0e]saq"pE&^MMJki^oRimT;FV=N]?sAGmBkeuZ9Z>BUt?BM[bfjsiDa29)45R^(h&Z3CMLWA/L",8#+o!a"'Pk9n!_6%5^(B3#j?TfIORF*F.!LeO7hP8?F1?!,SjjK\ZJIliSUT-2KDS[!Nq(s#1:a^<TXU,)Q:&A`0R-^!ni:N^h6Jf_MXTD;AGg_@cCLJp<NGNF]IbrpV!AME)G+n&n5#"$#_L6arhT3*`H39Kt>LgQm[LU@_q=erI1Q*@rIhD#-Hm3REOu@;a:,R0&,9NPG?#n)/$&9&u;2@E[=\lFNgkP.r7AA+uuAAJ[bG1?n!LcXA[jS%4n.k7[AYg9,2r5];FG\[XZe4OAg&bTYDB8TC>`X#L"3WN'tHMXbN!_OFGCj^`s8AK;fPPf[(lol;UN*7@.*DJ[B0Z0(N4rR8cp:qeZh?d:C;bkP=H*g@gTuQY'3>jjacGdj3RS(3GP9.cGjWIR0r@*maM#Ae0"05J\MI6R9Uu/9eo=Ujtoljm\8r5X@/Zn7a"()?kpOdAPUL';9Quglc<A4KS\aHkEg2DF`7VIZJ'=li+%"-ijM:$*YLT.EJc'4AsoUVoBIZ&P?&B@[Z)rgk?s"i9lL4qqSonLC8H^AZ8\uh!M]aj#\3Ugt`2:!q-r8lB:SkZn/RO._=WYOeOX+&E`/"6a(6-jgMA;)<XpQ)1B/d$l62>QaZV_mcUmbJHkSAQP9nT;:g&]/_[cid/#B'^r"VRAr]s#L?l%Cfr[f?IVE:aFgIJlJBFtl0Jsu^e9:mL$M5Rjqe-lOSD+qg_c"98eE#CZEV?1$GkGW1\?ASEOid7%da9TTV*U"J(>ZFLZ,urle0<HG=`U*G/^c!1Z_'6!F-VQ`789lG>Trh&"Bs)1cdKjX">9>^^qpY(Ur:n\J^L23.F02De5',d'4Rld4S-()X/!UTc#t$1C3)^.d4:cYDAiCjV']PTGA<lYJC2\5@t9Rp'0]/!N<_a#-6>7fhZu9MlD<@t"R'sXkSj]hb43V][>@?^mn3Q<`o(ru(T-1<rbAsDU,.l^N\^Ia:J*LXnlam#W/*ju;@FGFLFa#\o6-g5k'iDCjQ8J"]UB]YNJC`2D+ZITXQ0CtiAdb5]>C*U$AGm]:bg]g&pcmsV\re:Jc@*"bDT]?=F!j<lK8akFXjrlC5+6/4!/OZ15@&U*pTtqCaF':$p*u)UFsj#fX`t)+Z'/jTL?R(9KR6U-*h9#C=b5Ag:3=m8$g+Hfi'oCXDh3i:1K)FoJT7'*P<(\eNc-:TNXRPkILub#uQm`N8u,+#TaQa/[CQ_/[?iqST*i<BMrK4e71e+$:t*2i@T^QM<%hnk5bc$^sL]'!JkaJ(9k2sOroS%hV[%^1'/BJIDrW'nHBrj2Ebk.-2IbD'g3?)%NaI$8<NIBk3rXHoG6V`Vcum_iapIu(i'GC3T%]:f\bY20LeQ2Y4H</CDsNa:8b^=\(uBCD.48^2OSK'\r0-C(r\#uLGacTmqYpqom1AbQBVO*!gVn$Aa<$HTc'<9^&dk(Bi>nc\;9)'Pm[aeq(H3?6,Sk)(Q^>Ya,j!Qa(tY_6BZRUA!%-6;(Nj5@>^1jJOW'i/RHFJ.>r;eD,pNJe9-kT(m@qf6Q6-VD1DSAmD6O8o_[Ijil"WT5q7PK?(SlhBtUcpK%%aW#So7lq:%uJ`;nSi>;(TIXrj.BGKL0e,Wq-Z-ICoDcM_P)C^c<"2%/`.<1&J5;9R&\FA3uUlS?*&#pmq6A(_4T$c#1ZU(:`[L+32j3hEaVG\i_D50fF<JA&kC?a=2_^mcIXghhsoq,/8]`3gI:6E/df+La:.kd6kX$8ITC+Q8tpl%2&AFB[(\4hgeP=YYfO/TDmoUre4<"iWtf0?KP%FPCB]90U`cbZu;Ki\*+qWVGsF^5U&Der/@@4o.8\/B7F./Ma\GMt,%o^;L4en9K"<JSsSc-KD^l4hI25*)A5%;05/:Uhinc(Ip'7Y4YOiaU;::#B:I<3t/ZW+q6s"A9S<YnQ3]/#o*"$JkR>\:JXg.+0W[_nF5sR$g4mGb0"XH'V'Ao@ujFSSmGd[2u7[Gla@X+8-(^_dpeuXc;$1`5&O!]"`h1`eXfqs/<486ibV#H!\rFqGAl'dK)/'j&[W=JIm+dbM5%ZA6&*(gP%%#:P#Rs"a=V?oRH$uhV)[q<_>0;`Sl'A!=#8gV#IY(U3<BLILe(Q@g4cdRd+q5di28]i(5"WG)B`YDi9D\?6\s/8ftNR7$Of1\l`R6lHBIOp<2fk]D=*Klqn2aJ6C5,0:"^:n$BlW*)FUV'IRZ1)WQeuJ&mlT?P[C`3m,GY]^_#,4k&<5rQIU)AE7rO&Bbfo[*4`lF!&]&5PBq\J[cG'>kqd/?KuZ).Ths<+7fge#roJ@"(,Veub6B-L2LhHjr*5F6np];?O_t8;eopV4=.0U%(#?V(--$[K5esN>eo#@H<55)ucD5o>"Ul]@-u`bKGKEmC0??*oF.Vlj5SRc'4p"VJWn$SV$Fqp$!@1$C!Pd,05QqVkBT09OUNp;,'7'2!1/-cl~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 738.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 20 Tf 23 TL 216.93 0 Td (Athul Vinod) Tj T* -216.93 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 723.76 cm
+q
+BT 1 0 0 1 0 2.7 Tm 76.19265 0 Td 12 TL /F3 9.3 Tf 0 0 0 rg (Robotics R) Tj (&) Tj (D Engineer | UAV & FPV Systems | Embedded Hardware | Electromechanical Prototyping) Tj T* -76.19265 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 709.76 cm
+q
+BT 1 0 0 1 0 3 Tm 21.5918 0 Td 12 TL /F3 8.5 Tf 0 0 0 rg (Ernakulam / Kochi, India 682006 | ) Tj (+91 9074693738) Tj ( | ) Tj (vinodathul203@gmail.com) Tj ( | ) Tj (linkedin.com/in/athulvinod-in) Tj ( | ) Tj (athulvinod-portfolio.vercel.app) Tj T* -21.5918 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 689.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 687.76 m 576 687.76 l S
+q
+1 0 0 1 36 633.96 cm
+q
+BT 1 0 0 1 0 39.5 Tm 12.2 TL /F3 9.3 Tf 0 0 0 rg (Robotics & UAV R) Tj (&) Tj (D Engineer specializing in the design, development, and prototyping of intelligent electromechanical systems. Hands-on) Tj T* (experience in custom UAV electronics, flight controller development, robotic mechanisms, embedded systems, and electric vehicle platforms.) Tj T* (Skilled in translating engineering concepts into functional hardware through 3D CAD design, PCB integration, system debugging, and) Tj T* (performance testing. Driven by practical innovation, rapid prototyping, and solving complex engineering challenges.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 613.96 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (CORE ROBOTICS & UAV COMPETENCIES) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 611.96 m 576 611.96 l S
+q
+1 0 0 1 36 534.46 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 60 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (UAV & Flight Control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 60 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (Robotics & Embedded Hardware) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360 60 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (CAD, Fabrication & EV Systems) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 48.2 Tm 11.4 TL /F3 8.8 Tf 0 0 0 rg (\177 Pixhawk & ESP32-S3 Flight Controllers) Tj  T* (\177 Hexacopter & Micro-Whoop UAVs) Tj  T* (\177 BLDC Motors, ESCs & LiPo / 1S Power) Tj  T* (\177 GPS, Telemetry & IMU Sensor Integration) Tj  T* (\177 Semi-Autonomous & PID Flight Tuning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 1 cm
+q
+BT 1 0 0 1 0 48.2 Tm 11.4 TL /F3 8.8 Tf 0 0 0 rg (\177 Bipedal & Multi-DOF Servo Mechanisms) Tj  T* (\177 Custom PCB Layout & Pinout Integration) Tj  T* (\177 PWM / UART / I2C / SPI Communication) Tj  T* (\177 Wiring Harnesses & Power Distribution) Tj  T* (\177 Bench Testing & Root-Cause Debugging) Tj T* ET
+Q
+Q
+q
+1 0 0 1 360 1 cm
+q
+BT 1 0 0 1 0 48.2 Tm 11.4 TL /F3 8.8 Tf 0 0 0 rg (\177 Autodesk Fusion 360 Mechanical CAD) Tj  T* (\177 CoreXY 3D Printing & Step-Dir Plotters) Tj  T* (\177 Bench & Outdoor Flight Validation) Tj  T* (\177 Hardware Manuals & BOM Mapping) Tj  T* (\177 EV Powertrain, HV Safety & BMS) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 36 514.46 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 512.46 m 576 512.46 l S
+q
+1 0 0 1 36 495.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (QMark Technolabs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 370.8 495.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 9 Tf 11.8 TL 63.126 0 Td (13 Months \(4m Intern + 9m Full-Time\)) Tj T* -63.126 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 484.16 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.5 TL /F4 9.1 Tf 0 0 0 rg (Research & Development Engineer / Trainer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 414 484.16 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 110.997 0 Td (Kochi, Kerala) Tj T* -110.997 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 470.36 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Designed, prototyped, and validated hardware architectures for custom robotic assemblies, multi-DOF mechanisms, and UAV platforms.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 457.56 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Integrated ESP32 microcontrollers, IMUs, actuators, and supporting power electronics into functional physical prototypes.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 444.76 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Executed complete electrical harnessing, power distribution, root-cause troubleshooting, and iterative bench testing.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 431.96 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Conducted technical training and mentoring on microcontroller programming, sensor interfacing, and hands-on robotics concepts.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 414.16 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (Luminar Technolab) Tj T* ET
+Q
+Q
+q
+1 0 0 1 414 414.46 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 110.997 0 Td (Kochi, Kerala) Tj T* -110.997 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 402.66 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.5 TL /F4 9.1 Tf 0 0 0 rg (Fusion 360 CAD Trainer & Project Mentor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 388.86 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Instructed students in Autodesk Fusion 360 covering 3D modeling, parametric assemblies, and rapid prototyping workflows.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 376.06 cm
+q
+BT 1 0 0 1 11 2.7 Tm -8 0 Td 11.8 TL /F3 9.1 Tf 0 0 0 rg (\177) Tj ( ) Tj (Mentored students from concept to working prototypes on robotics, embedded systems, and mechanical hardware projects.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 357.06 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (SELECTED UAV, ROBOTICS & ENGINEERING PROJECTS) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 355.06 m 576 355.06 l S
+q
+1 0 0 1 36 338.26 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (MATRIX40: Custom 1S FPV Flight Controller PCB & Micro-Whoop UAV) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 338.56 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 44.775 0 Td (Custom PCB | ESP32-S3) Tj T* -44.775 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 313.66 cm
+q
+BT 1 0 0 1 0 14.5 Tm 11.8 TL /F3 9.1 Tf 0 0 0 rg (Engineered a 40) Tj (\327) Tj (40 mm custom 1S flight-controller PCB \(XIAO ESP32-S3, MPU-6050 IMU, AT7456E OSD, 5V boost, 4 switched-negative) Tj T* (motor outputs\) with a custom 3D-printed micro-whoop airframe and authored a 6-page hardware user manual.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 297.36 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (Hexacopter UAV: Semi-Autonomous 6-Rotor Platform \(Pixhawk\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 297.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F4 9 Tf 11.5 TL 41.292 0 Td (Pixhawk | Telemetry UAV) Tj T* -41.292 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 272.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F3 9.1 Tf 11.8 TL (Assembled, wired, and field-tested a semi-autonomous 6-rotor hexacopter built around a Pixhawk flight controller, telemetry module, GPS module,) Tj T* (BLDC motors, ESCs, and power distribution for stabilized outdoor flight validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 256.46 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (Bipedal Humanoid Prototype, Interactive Head & Leg Bench Test Rig) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 256.76 cm
+q
+BT 1 0 0 1 0 2.5 Tm 30.753 0 Td 11.5 TL /F4 9 Tf 0 0 0 rg (CAD & Multi-DOF Robotics) Tj T* -30.753 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 231.86 cm
+q
+BT 1 0 0 1 0 14.5 Tm -0.036067 Tw 11.8 TL /F3 9.1 Tf 0 0 0 rg (Modeled structural links in Fusion 360, fabricated FDM 3D-printed shells and joints, assembled multi-DOF high-torque servo legs, animated OLED) Tj T* 0 Tw (eye displays, and validated power and actuator behavior on the R) Tj (&) Tj (D bench.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 215.56 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (Custom CoreXY 3D Printer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 215.86 cm
+q
+BT 1 0 0 1 0 2.5 Tm 38.007 0 Td 11.5 TL /F4 9 Tf 0 0 0 rg (Mechatronics & Firmware) Tj T* -38.007 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 190.96 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F3 9.1 Tf 11.8 TL (Built a 220) Tj (\327) Tj (220 mm CoreXY 3D printer with a BTT Manta M4P controller, Marlin firmware, TMC2226 UART drivers, dual Z-axis, GT2 belts,) Tj T* (BTT Mini 12864 V2 display, and E3D J-head Bowden hotend; calibrated steps/mm, extrusion flow, and display/SD card initialization.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 174.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (VELKYN: Hand-Built Custom Electric Motorcycle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 441 174.96 cm
+q
+BT 1 0 0 1 0 2.5 Tm 28.215 0 Td 11.5 TL /F4 9 Tf 0 0 0 rg (EV Systems | 4) Tj (\327 Media Press) Tj T* -28.215 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 150.06 cm
+q
+BT 1 0 0 1 0 14.5 Tm 11.8 TL /F3 9.1 Tf 0 0 0 rg (Built a ~100 kg custom electric streetfighter with GI-pipe trellis frame, fiberglass body, custom wiring harness, BMS, and higher-torque) Tj T* (BLDC hub upgrade \(50 to 70 km range, ~3.5 hr charge\); featured in CarToq, Mathrubhumi, Kerala Kaumudi & Janmabhumi.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 127.56 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (EDUCATION, CERTIFICATIONS & AUTOMOTIVE INTERNSHIPS) Tj T* ET
+Q
+Q
+0 0 0 RG
+.55 w
+n 36 125.56 m 576 125.56 l S
+q
+1 0 0 1 36 108.76 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (EV Service & Maintenance Certification, IIT Palakkad \(IPTIF\), Devise Electronics & LFEI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 489.6 108.76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 9 Tf 11.8 TL 42.66 0 Td (March 2026) Tj T* -42.66 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 97.36 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.9 Tf 11.4 TL (Covered EV powertrain architecture, diagnostics, troubleshooting, high-voltage battery safety, and BMS fundamentals.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 82.06 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9.4 Tf 11.8 TL (Diploma in Automobile Engineering, Government Polytechnic College, Kalamassery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 489.6 82.06 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 9 Tf 11.8 TL 47.151 0 Td (April 2025) Tj T* -47.151 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 70.66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.9 Tf 11.4 TL (Core foundation in vehicle systems, electrical diagnostics, mechanical design, and workshop engineering.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 55.36 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.8 TL /F2 9.4 Tf 0 0 0 rg (Automotive Industry Internships, Indus Motors \(Thevara\) & Sree Gokulam Tata Motors \(Ambattukavu\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 489.6 55.36 cm
+q
+BT 1 0 0 1 0 2.8 Tm 29.403 0 Td 11.8 TL /F3 9 Tf 0 0 0 rg (May/Jun & Apr) Tj T* -29.403 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 43.96 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.9 Tf 11.4 TL (Assisted with vehicle electrical-system checks, fault diagnostics, servicing, and Pre-Delivery Inspection \(PDI\) workflows.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 xref
-0 14
+0 17
 0000000000 65535 f 
-0000000061 00000 n 
-0000000122 00000 n 
-0000000229 00000 n 
-0000000337 00000 n 
-0000000446 00000 n 
-0000000611 00000 n 
-0000000789 00000 n 
-0000000978 00000 n 
-0000001088 00000 n 
-0000001313 00000 n 
-0000001383 00000 n 
-0000001766 00000 n 
-0000001826 00000 n 
+0000000015 00000 n 
+0000000454 00000 n 
+0000000513 00000 n 
+0000000579 00000 n 
+0000000809 00000 n 
+0000011273 00000 n 
+0000011335 00000 n 
+0000011442 00000 n 
+0000011550 00000 n 
+0000011659 00000 n 
+0000011770 00000 n 
+0000011792 00000 n 
+0000011964 00000 n 
+0000012152 00000 n 
+0000012366 00000 n 
+0000012576 00000 n 
 trailer
 <<
-/ID 
-[<00891b117a7a17a7d5a677631bb1247b><00891b117a7a17a7d5a677631bb1247b>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 11 0 R
-/Root 10 0 R
-/Size 14
+/Size 17
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-6115
+23120
 %%EOF
